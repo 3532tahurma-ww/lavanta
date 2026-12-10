@@ -1,0 +1,14 @@
+{
+  "name": "Lavanta Müzik",
+  "short_name": "Lavanta",
+  "description": "Kişisel müzik çalar",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf7fd",
+  "theme_color": "#f6f0fc",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
