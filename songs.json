@@ -1,10 +1,52 @@
 [
     {
+        "id":  "A_Seat_by_the_Window.mp3",
+        "file":  "Musics/A_Seat_by_the_Window.mp3",
+        "title":  "A Seat by the Window",
+        "artist":  "",
+        "duration":  178
+    },
+    {
         "id":  "A_Secret_Hope.mp3",
         "file":  "Musics/A_Secret_Hope.mp3",
         "title":  "A Secret Hope",
         "artist":  "",
         "duration":  177
+    },
+    {
+        "id":  "Arquitectura_de_fuego.mp3",
+        "file":  "Musics/Arquitectura_de_fuego.mp3",
+        "title":  "Arquitectura de fuego",
+        "artist":  "",
+        "duration":  148
+    },
+    {
+        "id":  "Betonun_Çatlağında.mp3",
+        "file":  "Musics/Betonun_Çatlağında.mp3",
+        "title":  "Betonun Çatlağında",
+        "artist":  "",
+        "duration":  152
+    },
+    {
+        "id":  "C_est_La_Liberté.mp3",
+        "file":  "Musics/C_est_La_Liberté.mp3",
+        "title":  "C est La Liberté",
+        "artist":  "",
+        "duration":  30
+    },
+    {
+        "id":  "Dueña_del_paso.mp3",
+        "file":  "Musics/Dueña_del_paso.mp3",
+        "title":  "Dueña del paso",
+        "artist":  "",
+        "duration":  178
+    },
+    {
+        "id":  "Flor_en_el_asfalto.mp3",
+        "file":  "Musics/Flor_en_el_asfalto.mp3",
+        "title":  "Flor en el asfalto",
+        "artist":  "",
+        "duration":  156
     },
     {
         "id":  "Ivy_on_the_Tower.mp3",
@@ -19,6 +61,20 @@
         "title":  "Letters Left Unsent",
         "artist":  "",
         "duration":  156
+    },
+    {
+        "id":  "Mon_seul_étendard.mp3",
+        "file":  "Musics/Mon_seul_étendard.mp3",
+        "title":  "Mon seul étendard",
+        "artist":  "",
+        "duration":  118
+    },
+    {
+        "id":  "Sous_le_bitume.mp3",
+        "file":  "Musics/Sous_le_bitume.mp3",
+        "title":  "Sous le bitume",
+        "artist":  "",
+        "duration":  153
     },
     {
         "id":  "Stone_Wakes_To_Gold.mp3",
